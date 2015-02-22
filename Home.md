@@ -1,4 +1,4 @@
-Welcome to the bioreactor wiki!
+#Useful Bioreactor Resources
 
 [Baffles for Mixing](http://www.dynamixinc.com/baffled-by-baffles/)
 
